@@ -1,4 +1,4 @@
-# `polaris~` wiki 
+# `polaris~` Guide 
 * [Getting Started](https://www.github.com/sambilbow/polaris/wiki/)
   * [Components](https://www.github.com/sambilbow/polaris/wiki#components)
   * [Features](https://www.github.com/sambilbow/polaris/wiki#features)
