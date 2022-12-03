@@ -1,7 +1,4 @@
 # `polaris~` wiki 
-
-<img src="https://github.com/sambilbow/polaris/docs/demo.gif" width="100px"/>
-
 * [Home](https://www.github.com/sambilbow/polaris/wiki/Home)
 
 ## Checking
