@@ -1,5 +1,10 @@
 # `polaris~` wiki 
 * [Home](https://www.github.com/sambilbow/polaris/wiki/Home)
+  * [Home](https://www.github.com/sambilbow/polaris/wiki/Home#Components)
+  * [Home](https://www.github.com/sambilbow/polaris/wiki/Home#Features)
+    * [Home](https://www.github.com/sambilbow/polaris/wiki/Home#features#hardware)
+    * [Home](https://www.github.com/sambilbow/polaris/wiki/Home#features#engine)
+    * [Home](https://www.github.com/sambilbow/polaris/wiki/Home#features#audio)
 
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements)
