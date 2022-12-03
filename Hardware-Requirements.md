@@ -11,4 +11,4 @@
     - `note:` this device is now end-of-life, [Xvisio SeerSense XR50](https://www.xvisiotech.com/product/seersense-xr50/) is now recommended, ask on [Project North Star's Discord Server](https://discord.gg/9TtZhb4) for more details.
 
 # Audio
-- Bone Conduction Headphones [(used Aftershokz Aeropex, now Shokz Openrun)]((https://uk.shokz.com/products/openrun))
+- Bone Conduction Headphones [(used Aftershokz Aeropex, now Shokz Openrun)](https://uk.shokz.com/products/openrun)
