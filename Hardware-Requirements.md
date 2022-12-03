@@ -1,0 +1,10 @@
+  - Leap Motion Controller [(info)](https://www.ultraleap.com/product/leap-motion-controller/)
+  - Ambisonic Microphone [(used RØDE NT-SF1)](https://rode.com/en/microphones/360-ambisonic/nt-sf1)
+  - Bone Conduction Headphones [(used Aftershokz Aeropex, now Shokz Openrun)](https://uk.shokz.com/products/openrun)
+      - ESP32 - Devkit C [(info)](https://components101.com/microcontrollers/esp32-devkitc)
+      - MPU6050 IMU [(info)](https://components101.com/sensors/mpu6050-module)
+      - 18650 Lithium Ion Battery [(info)](https://components101.com/batteries/18650-lithium-cell)
+      - 18650 Wemos Battery Shield with Charging Unit ([example](https://www.electroschematics.com/battery-shield/))
+      - SPDT Toggle Switch [(info)](https://components101.com/switches/spdt-toggle-switch)
+      - USB cable for charging
+      - 2m of Cabling for IMU
