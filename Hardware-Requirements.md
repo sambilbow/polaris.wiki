@@ -1,10 +1,14 @@
-  - Leap Motion Controller [(info)](https://www.ultraleap.com/product/leap-motion-controller/)
-  - Ambisonic Microphone [(used RØDE NT-SF1)](https://rode.com/en/microphones/360-ambisonic/nt-sf1)
-  - Bone Conduction Headphones [(used Aftershokz Aeropex, now Shokz Openrun)](https://uk.shokz.com/products/openrun)
-      - ESP32 - Devkit C [(info)](https://components101.com/microcontrollers/esp32-devkitc)
-      - MPU6050 IMU [(info)](https://components101.com/sensors/mpu6050-module)
-      - 18650 Lithium Ion Battery [(info)](https://components101.com/batteries/18650-lithium-cell)
-      - 18650 Wemos Battery Shield with Charging Unit ([example](https://www.electroschematics.com/battery-shield/))
-      - SPDT Toggle Switch [(info)](https://components101.com/switches/spdt-toggle-switch)
-      - USB cable for charging
-      - 2m of Cabling for IMU
+# PC Specifications
+- Minimum system requirements for the North Star headset are found on the [Project Northstar Documentation Website](https://docs.projectnorthstar.org/getting-started/faq).
+- A DisplayPort connection that can output 4k@60Hz.
+- A USB (A) 3.2 Gen 2 connection (10Gb/s)
+- The headphones used require a stable Bluetooth audio connection.
+
+# Visual
+- Project North Star Headset [(used Combine Reality Deck X)](docs.projectnorthstar.org)
+  - Ultraleap Stereo IR 170 [info]()
+  - Intel Realsense T261 [info]()
+    - `note:` this device is now end-of-life, XR50 is now recommended, ask on [Project North Star's Discord Server](https://discord.gg/9TtZhb4) for more details.
+
+# Audio
+- Bone Conduction Headphones [(used Aftershokz Aeropex, now Shokz Openrun)

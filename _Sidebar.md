@@ -8,6 +8,10 @@
 
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements)
+  * [Operating System](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements#Operating-System)
+  * [Unity Editor](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements#Unity-Editor)
+  * [Ultraleap SDK](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements#Ultraleap-SDK)
+  * [Intel Realsense](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements#Intel-Realsense)
 * [Hardware Requirements](https://www.github.com/sambilbow/polaris/wiki/Hardware-Requirements)
 
 ## Making
