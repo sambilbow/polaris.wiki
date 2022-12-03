@@ -2,7 +2,7 @@
 - Windows 10 - 11
 
 ## Unity Editor
-- 2020.3.18f1 [available @ Unity3D Archive](unityhub://2020.3.18f1/a7d1c678663c)
+- 2020.3.18f1 [available @ Unity3D Archive](https://unity3d.com/get-unity/download?thank-you=update&download_nid=65149&os=Win)
 
 ## Ultraleap SDK
 - Gemini 5 or later [available @ LeapMotion](https://developer.leapmotion.com/tracking-software-download)
