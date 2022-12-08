@@ -13,7 +13,7 @@ The particle streams make use of the PureData patch located at `polaris/unity/As
 ## Orbs
 The orbs make use of the PureData patch located at `polaris/unity/Assets/StreamingAssets/PdAssets/polaris_study_sphere/main.pd`. Feel free to open that up and check out the mappings. ParticleForcefields are active on the floating Orb GameObjects, which means that the hand particles flow in interesting ways between the orbs.
 
-More contextual information about musical parameter mappings can be found in the publication and blog for this project. Additionally, the NIME presentation and experience demonstration provides audio-visual aid in understanding the parameter mappings.
+More detailed information about musical parameter mappings can be found in the publication and blog for this project. Additionally, the NIME presentation and experience demonstration provides audio-visual aid in understanding the parameter mappings.
 
 <div align="center">
 <br>
