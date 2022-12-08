@@ -1,10 +1,10 @@
 # `polaris~` Guide 
 * [Getting Started](https://www.github.com/sambilbow/polaris/wiki/)
 * [Components](https://www.github.com/sambilbow/polaris/wiki/Components)
-* [Features](https://www.github.com/sambilbow/polaris/wiki/Components#features)
-  * [Hardware](https://www.github.com/sambilbow/polaris/wiki/Components#hardware)
-  * [Engine](https://www.github.com/sambilbow/polaris/wiki/Components#engine)
-  * [Audio](https://www.github.com/sambilbow/polaris/wiki/Components#audio)
+  * [Features](https://www.github.com/sambilbow/polaris/wiki/Components#features)
+    * [Hardware](https://www.github.com/sambilbow/polaris/wiki/Components#hardware)
+    * [Engine](https://www.github.com/sambilbow/polaris/wiki/Components#engine)
+    * [Audio](https://www.github.com/sambilbow/polaris/wiki/Components#audio)
 
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/polaris/wiki/Software-Requirements)
